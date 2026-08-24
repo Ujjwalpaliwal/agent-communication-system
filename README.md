@@ -98,15 +98,15 @@ The primary goals behind this project are:
 ```
 ## Multi-Agent Communication System - Visualization & Documentation
 **1. Project Purpose & Overview**
-![Architecture Diagram](images/architecture.png)
+![Project Purpose](images/project_image_1.png)
 **2. System Architecture Overview**
-![Architecture Diagram](images/architecture.png)
+![System Architecture Overview](images/project_image_2.png)
 **3. Complete Workflow Diagram**
-![Architecture Diagram](images/architecture.png)
+![Complete Workflow Diagram](images/project_image_3.png)
 **4. Agent Communication Flow**
-![Architecture Diagram](images/architecture.png)
+![Agent Communication Flow](images/project_image_4.png)
 **5. Agent Capabilities & Interactions**
-![Architecture Diagram](images/architecture.png)
+![Agent Capabilities](images/project_image_5.png)
 
 
 ### Communication Flow
