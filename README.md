@@ -96,6 +96,18 @@ The primary goals behind this project are:
 │   nodes, edges, path-finding              │
 └──────────────────────────────────────────┘
 ```
+## Multi-Agent Communication System - Visualization & Documentation
+**1. Project Purpose & Overview**
+![Architecture Diagram](images/architecture.png)
+**2. System Architecture Overview**
+![Architecture Diagram](images/architecture.png)
+**3. Complete Workflow Diagram**
+![Architecture Diagram](images/architecture.png)
+**4. Agent Communication Flow**
+![Architecture Diagram](images/architecture.png)
+**5. Agent Capabilities & Interactions**
+![Architecture Diagram](images/architecture.png)
+
 
 ### Communication Flow
 
